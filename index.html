@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دار موسى | Dar Moussa — Pizza · Burger · Mashawi</title>
+  <meta name="description" content="دار موسى — بيتزا، برغر، مشاوي. عنابة، الجزائر" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="top">
+    <div class="header-inner container">
+      <div class="header-logo">
+        <img src="logo.jpg" alt="Dar Moussa Logo" class="logo-img" />
+      </div>
+      <nav class="header-nav">
+        <a href="#menu" class="nav-link">القائمة</a>
+        <a href="#hours" class="nav-link">أوقات العمل</a>
+        <a href="#footer" class="nav-link">تواصل معنا</a>
+      </nav>
+      <a href="tel:+213000000000" class="btn-contact">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.1a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        اتصل بنا
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav">
+      <a href="#menu" class="mobile-nav-link">القائمة</a>
+      <a href="#hours" class="mobile-nav-link">أوقات العمل</a>
+      <a href="#footer" class="mobile-nav-link">تواصل معنا</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content container">
+      <span class="hero-tagline">PIZZA &nbsp;·&nbsp; BURGER &nbsp;·&nbsp; MASHAWI</span>
+      <h1 class="hero-title">
+        <span class="hero-title-ar">دار موسى</span>
+        <span class="hero-title-en">Dar Moussa</span>
+      </h1>
+      <p class="hero-subtitle">تجربة طعام لا تُنسى في قلب عنابة — مكونات طازجة، نكهات أصيلة</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn-hero">
+          تصفح قائمة الطعام
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <a href="tel:+213000000000" class="btn-hero-outline">اطلب الآن</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">NOTRE MENU</span>
+        <h2 class="section-title">قائمة الطعام</h2>
+        <div class="section-divider">
+          <span class="divider-line"></span>
+          <span class="divider-icon">✦</span>
+          <span class="divider-line"></span>
+        </div>
+        <p class="section-desc">اختر صنفك المفضل واستمتع بأفضل المأكولات المُعدّة بعناية</p>
+      </div>
+
+      <div class="accordion" id="menu-accordion">
+
+        <!-- 1. BURGER -->
+        <div class="accordion-item" data-index="0">
+          <button class="accordion-header" aria-expanded="false">
+            <div class="category-info">
+              <span class="category-icon">🍔</span>
+              <div class="category-names">
+                <span class="category-name-ar">البرغر</span>
+                <span class="category-name-en">Burger</span>
+              </div>
+            </div>
+            <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-body">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">برغر دار موسى</span>
+                  <span class="item-name-en">BURGER DAR MOUSSA</span>
+                </div>
+                <span class="item-price">1000 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">برغر لحم مزدوج</span>
+                  <span class="item-name-en">DOUBLE VIANDE BURGER</span>
+                </div>
+                <span class="item-price">700 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">برغر دجاج مزدوج</span>
+                  <span class="item-name-en">DOUBLE CHICKEN BURGER</span>
+                </div>
+                <span class="item-price">500 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">برغر لحم</span>
+                  <span class="item-name-en">VIANDE BURGER</span>
+                </div>
+                <span class="item-price">400 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">برغر دجاج</span>
+                  <span class="item-name-en">CHICKEN BURGER</span>
+                </div>
+                <span class="item-price">300 <small>DA</small></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 2. TURK -->
+        <div class="accordion-item" data-index="1">
+          <button class="accordion-header" aria-expanded="false">
+            <div class="category-info">
+              <span class="category-icon">🥙</span>
+              <div class="category-names">
+                <span class="category-name-ar">التركي — إختصاصنا</span>
+                <span class="category-name-en">Turk — Notre Spécialité</span>
+              </div>
+            </div>
+            <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-body">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">تركي دار موسى</span>
+                  <span class="item-name-en">TURK DAR MOUSSA</span>
+                </div>
+                <span class="item-price">700 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">تركي ميكس</span>
+                  <span class="item-name-en">TURK MIXTE</span>
+                </div>
+                <span class="item-price">550 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">تركي لحم</span>
+                  <span class="item-name-en">TURK VIANDE</span>
+                </div>
+                <span class="item-price">450 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">تركي دجاج</span>
+                  <span class="item-name-en">TURK POULET</span>
+                </div>
+                <span class="item-price">450 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">تركي جبن</span>
+                  <span class="item-name-en">TURK FROMAGE</span>
+                </div>
+                <span class="item-price">400 <small>DA</small></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 3. SOUFFLET -->
+        <div class="accordion-item" data-index="2">
+          <button class="accordion-header" aria-expanded="false">
+            <div class="category-info">
+              <span class="category-icon">🥖</span>
+              <div class="category-names">
+                <span class="category-name-ar">السوفلي</span>
+                <span class="category-name-en">Soufflet</span>
+              </div>
+            </div>
+            <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-body">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سوفليه كالتروني دار موسى</span>
+                  <span class="item-name-en">SOUFFLET CALZONI DAR MOUSSA</span>
+                </div>
+                <span class="item-price">800 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">باغيت محشية</span>
+                  <span class="item-name-en">BAGUETTE FARCIE</span>
+                </div>
+                <span class="item-price">600 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سوفليه 5 أجبان</span>
+                  <span class="item-name-en">SOUFFLET 5 FROMAGES</span>
+                </div>
+                <span class="item-price">600 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سوفليه مرقاز</span>
+                  <span class="item-name-en">SOUFFLET MERGUEZ</span>
+                </div>
+                <span class="item-price">600 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سوفليه كبدة</span>
+                  <span class="item-name-en">SOUFFLET KEBDA</span>
+                </div>
+                <span class="item-price">500 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سوفليه لحم</span>
+                  <span class="item-name-en">SOUFFLET VIANDE</span>
+                </div>
+                <span class="item-price">500 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سوفليه تونة</span>
+                  <span class="item-name-en">SOUFFLET THON</span>
+                </div>
+                <span class="item-price">500 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سوفليه دجاج</span>
+                  <span class="item-name-en">SOUFFLET POULET</span>
+                </div>
+                <span class="item-price">450 <small>DA</small></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 4. PIZZA -->
+        <div class="accordion-item" data-index="3">
+          <button class="accordion-header" aria-expanded="false">
+            <div class="category-info">
+              <span class="category-icon">🍕</span>
+              <div class="category-names">
+                <span class="category-name-ar">البيتزا</span>
+                <span class="category-name-en">Pizza</span>
+              </div>
+            </div>
+            <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-body">
+            <p class="category-note">
+              جميع البيتزا تحتوي على بصل وفلفل حلو — <em>Toutes les pizzas contiennent oignons et poivrons doux</em>
+            </p>
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا فواكه البحر</span>
+                  <span class="item-name-en">PIZZA FRUITS DE MER</span>
+                </div>
+                <span class="item-price">1000 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا سومين</span>
+                  <span class="item-name-en">PIZZA SOMAN</span>
+                </div>
+                <span class="item-price">1000 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا بيروني</span>
+                  <span class="item-name-en">PIZZA PEPPERONI</span>
+                </div>
+                <span class="item-price">800 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا روبيان</span>
+                  <span class="item-name-en">PIZZA CREVETTES</span>
+                </div>
+                <span class="item-price">700 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا دار موسى</span>
+                  <span class="item-name-en">PIZZA DAR MOUSSA</span>
+                </div>
+                <span class="item-price">700 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا دجاج مدخن</span>
+                  <span class="item-name-en">PIZZA POULET FUMÉ</span>
+                </div>
+                <span class="item-price">600 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا 4 أجبان</span>
+                  <span class="item-name-en">PIZZA 4 FROMAGES</span>
+                </div>
+                <span class="item-price">500 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا نباتية</span>
+                  <span class="item-name-en">PIZZA VÉGÉTARIENNE</span>
+                </div>
+                <span class="item-price">500 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا لحم مفروم</span>
+                  <span class="item-name-en">PIZZA VIANDE HACHÉE</span>
+                </div>
+                <span class="item-price">450 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا مارغريتا</span>
+                  <span class="item-name-en">PIZZA MARGHERITA</span>
+                </div>
+                <span class="item-price">400 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا أنشوا</span>
+                  <span class="item-name-en">PIZZA ANCHOIS</span>
+                </div>
+                <span class="item-price">400 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا فطر</span>
+                  <span class="item-name-en">PIZZA CHAMPIGNONS</span>
+                </div>
+                <span class="item-price">400 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا تونة</span>
+                  <span class="item-name-en">PIZZA THON</span>
+                </div>
+                <span class="item-price">400 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا مرقاز</span>
+                  <span class="item-name-en">PIZZA MERGUEZ</span>
+                </div>
+                <span class="item-price">350 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا نابوليتان</span>
+                  <span class="item-name-en">PIZZA NAPOLITAINE</span>
+                </div>
+                <span class="item-price">350 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">بيتزا دجاج</span>
+                  <span class="item-name-en">PIZZA POULET</span>
+                </div>
+                <span class="item-price">350 <small>DA</small></span>
+              </li>
+              <li class="menu-item item--special">
+                <div class="item-info">
+                  <span class="item-name-ar">ميكس من جميع المكونات</span>
+                  <span class="item-name-en">MIX DE TOUS LES INGRÉDIENTS</span>
+                </div>
+                <span class="item-price item-price--ask">عند الطلب</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 5. PAIN MAISON -->
+        <div class="accordion-item" data-index="4">
+          <button class="accordion-header" aria-expanded="false">
+            <div class="category-info">
+              <span class="category-icon">🥪</span>
+              <div class="category-names">
+                <span class="category-name-ar">ساندويتش خبز الدار</span>
+                <span class="category-name-en">Sandwich Pain Maison</span>
+              </div>
+            </div>
+            <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-body">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار كبدة بقري</span>
+                  <span class="item-name-en">PAIN MAISON KEBDA BEGRI</span>
+                </div>
+                <span class="item-price">620 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار كبدة غنمي</span>
+                  <span class="item-name-en">PAIN MAISON KEBDA GHANMI</span>
+                </div>
+                <span class="item-price">620 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار مرقاز خاص</span>
+                  <span class="item-name-en">PAIN MAISON MERGUEZ SPÉCIAL</span>
+                </div>
+                <span class="item-price">570 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار إسكالوب متبل</span>
+                  <span class="item-name-en">PAIN MAISON ESCALOPE MARINÉE</span>
+                </div>
+                <span class="item-price">480 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار 4 أجبان مرقاز</span>
+                  <span class="item-name-en">PAIN MAISON 4 FROMAGES MERGUEZ</span>
+                </div>
+                <span class="item-price">470 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار كبدة دجاج</span>
+                  <span class="item-name-en">PAIN MAISON KEBDA POULET</span>
+                </div>
+                <span class="item-price">440 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار كباب لحم</span>
+                  <span class="item-name-en">PAIN MAISON KEBAB VIANDE</span>
+                </div>
+                <span class="item-price">420 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار كباب دجاج</span>
+                  <span class="item-name-en">PAIN MAISON KEBAB DJAJ</span>
+                </div>
+                <span class="item-price">420 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار 4 أجبان إسكالوب</span>
+                  <span class="item-name-en">PAIN MAISON 4 FROMAGES ESCALOPE</span>
+                </div>
+                <span class="item-price">400 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار جبن إضافي</span>
+                  <span class="item-name-en">PAIN MAISON EXTRA FROMAGE</span>
+                </div>
+                <span class="item-price">250 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار 5 أجبان</span>
+                  <span class="item-name-en">PAIN MAISON 5 FROMAGES</span>
+                </div>
+                <span class="item-price">200 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">خبز الدار 4 أجبان</span>
+                  <span class="item-name-en">PAIN MAISON 4 FROMAGES</span>
+                </div>
+                <span class="item-price">120 <small>DA</small></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 6. SPAGHETTI & GRATIN -->
+        <div class="accordion-item" data-index="5">
+          <button class="accordion-header" aria-expanded="false">
+            <div class="category-info">
+              <span class="category-icon">🍝</span>
+              <div class="category-names">
+                <span class="category-name-ar">السباغيتي والغراتان</span>
+                <span class="category-name-en">Spaghetti &amp; Gratin</span>
+              </div>
+            </div>
+            <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-body">
+            <ul class="menu-list">
+              <li class="menu-item item-group-label"><span>— سباغيتي / Spaghetti —</span></li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سباغيتي فواكه البحر</span>
+                  <span class="item-name-en">SPAGHETTI FRUITS DE MER</span>
+                </div>
+                <span class="item-price">1300 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سباغيتي 4 أجبان</span>
+                  <span class="item-name-en">SPAGHETTI 4 FROMAGES</span>
+                </div>
+                <span class="item-price">1200 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سباغيتي روبيان</span>
+                  <span class="item-name-en">SPAGHETTI CREVETTES</span>
+                </div>
+                <span class="item-price">1000 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سباغيتي مرقاز</span>
+                  <span class="item-name-en">SPAGHETTI MERGUEZ</span>
+                </div>
+                <span class="item-price">900 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">سباغيتي بولونيز</span>
+                  <span class="item-name-en">SPAGHETTI BOLOGNAISE</span>
+                </div>
+                <span class="item-price">800 <small>DA</small></span>
+              </li>
+              <li class="menu-item item-group-label"><span>— غراتان / Gratin —</span></li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">غراتان روبيان</span>
+                  <span class="item-name-en">GRATIN CREVETTES</span>
+                </div>
+                <span class="item-price">1000 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">غراتان لحم مفروم</span>
+                  <span class="item-name-en">GRATIN VIANDE HACHÉE</span>
+                </div>
+                <span class="item-price">600 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">غراتان كبدة</span>
+                  <span class="item-name-en">GRATIN KEBDA</span>
+                </div>
+                <span class="item-price">600 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">غراتان دجاج</span>
+                  <span class="item-name-en">GRATIN POULET</span>
+                </div>
+                <span class="item-price">500 <small>DA</small></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 7. MACHAOUI -->
+        <div class="accordion-item" data-index="6">
+          <button class="accordion-header" aria-expanded="false">
+            <div class="category-info">
+              <span class="category-icon">🥩</span>
+              <div class="category-names">
+                <span class="category-name-ar">أطباق المشاوي</span>
+                <span class="category-name-en">Plats Machaoui</span>
+              </div>
+            </div>
+            <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-body">
+            <ul class="menu-list">
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق كبدة غنمي</span>
+                  <span class="item-name-en">PLAT KEBDA GHANMI</span>
+                </div>
+                <span class="item-price">2500 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق كوتليت</span>
+                  <span class="item-name-en">PLAT CÔTELETTES</span>
+                </div>
+                <span class="item-price">2200 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق كبدة بقر</span>
+                  <span class="item-name-en">PLAT KEBDA BAKRI</span>
+                </div>
+                <span class="item-price">2200 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق ضلع لحم البقر</span>
+                  <span class="item-name-en">PLAT CÔTE DE BŒUF</span>
+                </div>
+                <span class="item-price">2200 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق انتركوت</span>
+                  <span class="item-name-en">PLAT ENTRECÔTE</span>
+                </div>
+                <span class="item-price">1800 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق شرائح اللحم</span>
+                  <span class="item-name-en">TRANCHE DE VIANDE</span>
+                </div>
+                <span class="item-price">1400 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق إسكالوب متبل</span>
+                  <span class="item-name-en">PLAT ESCALOPE MARINÉE</span>
+                </div>
+                <span class="item-price">1200 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق مرقاز</span>
+                  <span class="item-name-en">PLAT MERGUEZ</span>
+                </div>
+                <span class="item-price">1200 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق جوانح</span>
+                  <span class="item-name-en">PLAT JWANEH</span>
+                </div>
+                <span class="item-price">1200 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق مشاوي كباب</span>
+                  <span class="item-name-en">PLAT MACHAOUI KEBAB</span>
+                </div>
+                <span class="item-price">1000 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق مشاوي إسكالوب</span>
+                  <span class="item-name-en">PLAT TRANCHE ESCALOPE</span>
+                </div>
+                <span class="item-price">1000 <small>DA</small></span>
+              </li>
+              <li class="menu-item">
+                <div class="item-info">
+                  <span class="item-name-ar">طبق شرائح اللحم المفروم</span>
+                  <span class="item-name-en">PLAT STEAK HACHÉ</span>
+                </div>
+                <span class="item-price">1000 <small>DA</small></span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 8. GRILLADES -->
+        <div class="accordion-item" data-index="7">
+          <button class="accordion-header" aria-expanded="false">
+            <div class="category-info">
+              <span class="category-icon">🔥</span>
+              <div class="category-names">
+                <span class="category-name-ar">المشويات — بالقطعة والميزان</span>
+                <span class="category-name-en">Grillades — à la Pièce &amp; au Poids</span>
+              </div>
+            </div>
+            <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-body">
+            <ul class="menu-list">
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">إسكالوب متبل</span><span class="item-name-en">ESCALOPE MARINÉE</span></div><span class="item-price">120 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">إسكالوب</span><span class="item-name-en">ESCALOPE</span></div><span class="item-price">40 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">ستيك مفروم</span><span class="item-name-en">STEAK HACHÉ</span></div><span class="item-price">350 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">مرقاز خاص</span><span class="item-name-en">MERGUEZ SPÉCIAL</span></div><span class="item-price">150 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">كباب لحم</span><span class="item-name-en">KEBAB VIANDE</span></div><span class="item-price">100 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">كباب دجاج</span><span class="item-name-en">KEBAB POULET</span></div><span class="item-price">100 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">كبدة غنمي</span><span class="item-name-en">KEBDA GHANMI</span></div><span class="item-price">100 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">كبدة بقري</span><span class="item-name-en">KEBDA BAKRI</span></div><span class="item-price">100 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">كبدة دجاج</span><span class="item-name-en">KEBDA POULET</span></div><span class="item-price">80 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">مرقاز</span><span class="item-name-en">MERGUEZ</span></div><span class="item-price">70 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">لحم</span><span class="item-name-en">VIANDE</span></div><span class="item-price">60 <small>DA</small></span></li>
+            </ul>
+            <div class="weight-note">
+              <span class="weight-label">السعر بالميزان — Prix au Poids:</span>
+              <span class="weight-items">شريحة إسكالوب &bull; انتروكوت &bull; شريحة لحم &bull; كوت دو بوف</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 9. EXTRAS & SALADS -->
+        <div class="accordion-item" data-index="8">
+          <button class="accordion-header" aria-expanded="false">
+            <div class="category-info">
+              <span class="category-icon">🥗</span>
+              <div class="category-names">
+                <span class="category-name-ar">المقبلات والسلطات والأطباق الأخرى</span>
+                <span class="category-name-en">Entrées, Salades &amp; Extras</span>
+              </div>
+            </div>
+            <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-body">
+            <ul class="menu-list">
+              <li class="menu-item item-group-label"><span>— مقبلات / Entrées —</span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">كامامبير مشوي</span><span class="item-name-en">CAMEMBERT GRILLÉ</span></div><span class="item-price">400 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">طبق 3 أجبان</span><span class="item-name-en">PLAT 3 FROMAGES</span></div><span class="item-price">350 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">بطاطا مقلية</span><span class="item-name-en">FRITES</span></div><span class="item-price">200 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">حميس</span><span class="item-name-en">HAMIS</span></div><span class="item-price">200 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">زيتون</span><span class="item-name-en">OLIVES</span></div><span class="item-price">200 <small>DA</small></span></li>
+              <li class="menu-item item-group-label"><span>— إسكالوب / Plats Escalope —</span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">إسكالوب بالفطر</span><span class="item-name-en">ESCALOPE AUX CHAMPIGNONS</span></div><span class="item-price">1200 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">إسكالوب مع بيض ومرقاز</span><span class="item-name-en">ESCALOPE ŒUFS &amp; MERGUEZ</span></div><span class="item-price">1100 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">إسكالوب بالكريمة</span><span class="item-name-en">ESCALOPE À LA CRÈME</span></div><span class="item-price">1000 <small>DA</small></span></li>
+              <li class="menu-item item-group-label"><span>— سلطات / Salades —</span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">سلطة سيزار</span><span class="item-name-en">SALADE CÉSAR</span></div><span class="item-price">500 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">سلطة تونة</span><span class="item-name-en">SALADE THON</span></div><span class="item-price">400 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">سلطة جزائرية</span><span class="item-name-en">SALADE ALGÉRIENNE</span></div><span class="item-price">350 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">سلطة تونسية</span><span class="item-name-en">SALADE TUNISIENNE</span></div><span class="item-price">350 <small>DA</small></span></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 10. SUPPLEMENTS -->
+        <div class="accordion-item" data-index="9">
+          <button class="accordion-header" aria-expanded="false">
+            <div class="category-info">
+              <span class="category-icon">➕</span>
+              <div class="category-names">
+                <span class="category-name-ar">الإضافات</span>
+                <span class="category-name-en">Suppléments</span>
+              </div>
+            </div>
+            <svg class="accordion-arrow" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="accordion-body">
+            <ul class="menu-list">
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">فطر / تونة / دجاج / دجاج مدخن / مرقاز / لحم مفروم</span><span class="item-name-en">Champignons / Thon / Poulet / Poulet Fumé / Merguez / V. Hachée</span></div><span class="item-price">200 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">جبن أبيض</span><span class="item-name-en">FROMAGE BLANC</span></div><span class="item-price">50 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">جبن كامامبير</span><span class="item-name-en">FROMAGE CAMEMBERT</span></div><span class="item-price">100 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">صلصة بيضاء</span><span class="item-name-en">SAUCE BLANCHE</span></div><span class="item-price">100 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">جبن غرويير / غودا / روكفور / موزاريلا</span><span class="item-name-en">Gruyère / Gouda / Roquefort / Mozzarella</span></div><span class="item-price">200 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">روبيان</span><span class="item-name-en">CREVETTES</span></div><span class="item-price">350 <small>DA</small></span></li>
+              <li class="menu-item"><div class="item-info"><span class="item-name-ar">سلمون</span><span class="item-name-en">SAUMON</span></div><span class="item-price">500 <small>DA</small></span></li>
+            </ul>
+          </div>
+        </div>
+
+      </div><!-- /accordion -->
+    </div>
+  </section>
+
+  <!-- ===== HOURS STRIP ===== -->
+  <section class="hours-section" id="hours">
+    <div class="container hours-grid">
+      <div class="hours-card">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <div><span class="hours-label">أوقات العمل</span><span class="hours-value">كل يوم — 11:00 إلى 23:00</span></div>
+      </div>
+      <div class="hours-card">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <div><span class="hours-label">الموقع</span><span class="hours-value">عنابة، الجزائر — Annaba, Algeria</span></div>
+      </div>
+      <div class="hours-card">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13.1a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <div><span class="hours-label">التوصيل والاستلام</span><span class="hours-value">متاح — اتصل للطلب</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="logo.jpg" alt="Dar Moussa Logo" class="footer-logo" />
+        <p class="footer-tagline">PIZZA &nbsp;·&nbsp; BURGER &nbsp;·&nbsp; MASHAWI</p>
+        <p class="footer-location">عنابة، الجزائر</p>
+      </div>
+      <div class="footer-links">
+        <h4>روابط سريعة</h4>
+        <a href="#top">الرئيسية</a>
+        <a href="#menu">القائمة</a>
+        <a href="#hours">أوقات العمل</a>
+      </div>
+      <div class="footer-social">
+        <h4>تابعنا</h4>
+        <div class="social-icons">
+          <a href="#" class="social-icon" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="TikTok">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 دار موسى — Dar Moussa. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
